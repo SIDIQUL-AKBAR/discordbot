@@ -1,0 +1,14 @@
+{
+  "name": "discord-server-importer-bot",
+  "version": "1.0.0",
+  "description": "Discord bot to import server templates from JSON",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
